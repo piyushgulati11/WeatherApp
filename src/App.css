@@ -42,7 +42,9 @@
 }
 
 body {
-  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+  background: url('https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/India-locator-map-blank.svg/1200px-India-locator-map-blank.svg.png') no-repeat center center fixed, linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+  background-size: 60vw auto, cover;
+  background-blend-mode: lighten;
   min-height: 100vh;
   margin: 0;
   font-family: 'Segoe UI', 'Roboto', 'Arial', sans-serif;
@@ -88,6 +90,40 @@ body {
 .weather-controls input[type="date"]:focus {
   border: 1.5px solid #2d3a4a;
   outline: none;
+}
+
+.weather-controls label[for="city-select"] {
+  margin-left: 1rem;
+}
+
+.weather-controls select {
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: 1.5px solid #a8edea;
+  font-size: 1.1rem;
+  background: #f7fafd;
+  transition: border 0.2s;
+}
+
+.weather-controls select:focus {
+  border: 1.5px solid #2d3a4a;
+  outline: none;
+}
+
+.weather-controls button[title="Refresh"] {
+  padding: 0.5rem 1rem;
+  font-size: 1.2rem;
+  background: #e0c3fc;
+  border: 1.5px solid #a8edea;
+  border-radius: 8px;
+  margin-left: 0.5rem;
+  cursor: pointer;
+  transition: background 0.2s, border 0.2s;
+}
+
+.weather-controls button[title="Refresh"]:hover {
+  background: #a8edea;
+  border: 1.5px solid #2d3a4a;
 }
 
 .weather-loading {
@@ -137,6 +173,12 @@ body {
 .weather-card div {
   font-size: 1.08rem;
   margin-bottom: 0.2rem;
+}
+.weather-card ul {
+  margin: 0.2em 0 0.2em 1.2em;
+  padding: 0;
+  font-size: 1rem;
+  color: #3a3a7c;
 }
 
 @media (max-width: 700px) {
